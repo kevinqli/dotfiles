@@ -131,3 +131,8 @@ export PATH="$PATH:/Users/kevinqli/.daml/bin"
 
 # Use Homebrew MacVim with Python 3 support
 alias vim="/opt/homebrew/bin/vim"
+
+# direnv: load per-directory .envrc files (if installed)
+if command -v direnv >/dev/null 2>&1; then
+  eval "$(direnv hook zsh)"
+fi
